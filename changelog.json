@@ -65,13 +65,13 @@
         "feat(release): add AI-powered release notes",
         "fix(urls): update Cineflix website links",
         "fix(ui): refine song menu behavior",
-        "fix(workmanager): configure safe initialization",
-        "fix(login): finalize Google login WebView layout"
+        "fix(workmanager): configure safe initialization"
       ]
     },
     {
       "title": "Internal",
       "items": [
+        "chore(domain): migrate app share and web links to cineflix777.dpdns.org",
         "refactor(ui): refine Home, Library, Artist, and Settings layouts",
         "Update build.gradle.kts",
         "chore(release): bump version to 1.5.1 (172)",
