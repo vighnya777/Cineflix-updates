@@ -5,14 +5,20 @@
     {
       "title": "Highlights",
       "items": [
-        "feat(ui): add scroll-collapsing bottom navbar with inline MiniPlayer",
-        "Update release.yml",
-        "fix(sync): fix liked songs sync order, podcast hydration, and network crash handling"
+        "feat(lyrics): upgrade lyrics styling, Share as Image customizer, and AI/ML API preset",
+        "Update latest release link in README.md",
+        "fix(ci): provide DataStore binding in AppModule and align AimlApiPresetTest with HTTPS-only endpoint check"
       ]
     },
     {
       "title": "New Features",
       "items": [
+        "feat(lyrics): upgrade lyrics styling, Share as Image customizer, and AI/ML API preset",
+        "feat(wrapped): redesign Wrapped with 18 slides and Listening Age",
+        "feat(dsp): add Audio Lab DSP, Smart Crossmix, and Song Editor",
+        "feat(connect): secure Cineflix Connect with mTLS and preserve local liked songs",
+        "feat(wrapped): add animated story slides and interactive share card editor",
+        "feat(playback): add Origin Island and floating Dynamic Island playback capsule",
         "feat(ui): add scroll-collapsing bottom navbar with inline MiniPlayer",
         "feat(connect): add Cineflix Connect LAN sync and audio output menu",
         "feat(ai-hub): add API Route and Opper AI providers with latest model presets",
@@ -31,15 +37,13 @@
         "feat(core): add ported PreferenceKeys and Cineflix-branded strings",
         "feat(shraddha): confirm before opening links in chat",
         "ui: polish Shraddha AI empty state and composer",
-        "feat(i18n): add Bengali localization",
-        "docs(readme): refresh Cineflix branding and documentation",
-        "feat(player): improve playback interactions",
-        "feat(auth): improve login screen"
+        "feat(i18n): add Bengali localization"
       ]
     },
     {
       "title": "Improvements",
       "items": [
+        "Update latest release link in README.md",
         "Update release.yml",
         "recovery gone features"
       ]
@@ -47,6 +51,9 @@
     {
       "title": "Bug Fixes",
       "items": [
+        "fix(ci): provide DataStore binding in AppModule and align AimlApiPresetTest with HTTPS-only endpoint check",
+        "perf(ui): reduce startup/scroll lag and add manual skip fade, auto-downloads, and Spotify WebView fix",
+        "fix(playback): add remote playback proxy, cache quality invalidation, and Listen Together leak fixes",
         "fix(sync): fix liked songs sync order, podcast hydration, and network crash handling",
         "fix(ci): configure Google Maven Central mirror for Robolectric unit tests",
         "fix(playback): enhance audio stream resolution and cutoff guard robustness",
@@ -59,23 +66,17 @@
         "fix(android): resolve Kotlin compilation errors",
         "fix(bugs): known bugs",
         "fix(discord): handle gateway websocket failures cleanly",
-        "fix(lyrics): merge syllables into complete words",
-        "fix(ota): correct README version replacement regex",
-        "fix(player): restore Echo album art and previous-item logic",
-        "feat(release): add AI-powered release notes",
-        "fix(urls): update Cineflix website links",
-        "fix(ui): refine song menu behavior",
-        "fix(workmanager): configure safe initialization"
+        "fix(lyrics): merge syllables into complete words"
       ]
     },
     {
       "title": "Internal",
       "items": [
+        "test(stats): implement automaticDownloadCandidatesSince in FakeSongPlayStatsDao",
         "chore(domain): migrate app share and web links to cineflix777.dpdns.org",
         "refactor(ui): refine Home, Library, Artist, and Settings layouts",
         "Update build.gradle.kts",
-        "chore(release): bump version to 1.5.1 (172)",
-        "chore(release): bump version to 1.4.9 (170)"
+        "chore(release): bump version to 1.5.1 (172)"
       ]
     }
   ]
