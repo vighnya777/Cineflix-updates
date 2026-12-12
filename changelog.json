@@ -5,14 +5,15 @@
     {
       "title": "Highlights",
       "items": [
-        "feat(lyrics): upgrade lyrics styling, Share as Image customizer, and AI/ML API preset",
+        "feat(settings): add custom gallery app icon shortcut creator",
         "Update latest release link in README.md",
-        "fix(ci): provide DataStore binding in AppModule and align AimlApiPresetTest with HTTPS-only endpoint check"
+        "fix(widget): update Adaptive Player widget and wire playback fixes in MusicService"
       ]
     },
     {
       "title": "New Features",
       "items": [
+        "feat(settings): add custom gallery app icon shortcut creator",
         "feat(lyrics): upgrade lyrics styling, Share as Image customizer, and AI/ML API preset",
         "feat(wrapped): redesign Wrapped with 18 slides and Listening Age",
         "feat(dsp): add Audio Lab DSP, Smart Crossmix, and Song Editor",
@@ -36,21 +37,28 @@
         "feat(player): add SongDnaBottomSheet and wire it in PlayerMenu",
         "feat(core): add ported PreferenceKeys and Cineflix-branded strings",
         "feat(shraddha): confirm before opening links in chat",
-        "ui: polish Shraddha AI empty state and composer",
-        "feat(i18n): add Bengali localization"
+        "ui: polish Shraddha AI empty state and composer"
       ]
     },
     {
       "title": "Improvements",
       "items": [
         "Update latest release link in README.md",
-        "Update release.yml",
-        "recovery gone features"
+        "Update release.yml"
       ]
     },
     {
       "title": "Bug Fixes",
       "items": [
+        "fix(widget): update Adaptive Player widget and wire playback fixes in MusicService",
+        "fix(playback): prevent SponsorBlock carryover across queue transitions",
+        "fix(playback): preserve custom speed and pitch across crossfade transitions",
+        "fix(playback): validate title, artist, and duration in ExtraAudioSources",
+        "fix(lyrics): keep pretty-printed TTML cues on one LRC line",
+        "fix(ui): align share icon size with other song menu actions",
+        "fix(ui): keep BottomSheet mini player anchored on screen rotation",
+        "fix(playback): keep MediaLibrarySession active on Bluetooth and car routes",
+        "fix(spotify): paginate liked songs and playlists beyond 50 tracks",
         "fix(ci): provide DataStore binding in AppModule and align AimlApiPresetTest with HTTPS-only endpoint check",
         "perf(ui): reduce startup/scroll lag and add manual skip fade, auto-downloads, and Spotify WebView fix",
         "fix(playback): add remote playback proxy, cache quality invalidation, and Listen Together leak fixes",
@@ -59,14 +67,7 @@
         "fix(playback): enhance audio stream resolution and cutoff guard robustness",
         "fix(deeplink): resolve cineflix:// custom scheme route parsing in MainActivity",
         "fix(ui): stop Shraddha composer jump when song starts playing",
-        "fix: make LibraryFilter when exhaustive (SPOTIFY + PODCASTS)",
-        "fix(discord,lyrics): gateway fail-fast and KPoe word merging",
-        "fix(discord): fail fast and clean up when the gateway websocket fails",
-        "fix(playback): preserve background playback when app is dismissed",
-        "fix(android): resolve Kotlin compilation errors",
-        "fix(bugs): known bugs",
-        "fix(discord): handle gateway websocket failures cleanly",
-        "fix(lyrics): merge syllables into complete words"
+        "fix: make LibraryFilter when exhaustive (SPOTIFY + PODCASTS)"
       ]
     },
     {
